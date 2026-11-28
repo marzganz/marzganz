@@ -1,27 +1,27 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:020617&height=200&section=header&text=MARZGANZ&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Mahasiswa%20Teknik%20Informatika&descAlignY=58&descSize=18&descColor=94a3b8" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:020617&height=200&section=header&text=BONIFASIUS%20DAMAR&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Informatics%20Engineering%20Student&descAlignY=58&descSize=18&descColor=94a3b8" width="100%"/>
 
-# 👋 Halo, Saya Marzganz
+# 👋 Hello, I'm Bonifasius Damar
 
-### 🎓 Mahasiswa Teknik Informatika
-### 💻 Java • C++ • Database • Algoritma
+### 🎓 Informatics Engineering Student
+### 💻 Java • C++ • Database • Algorithms
 
 </div>
 
 ---
 
-## 🧑‍💻 Tentang Saya
+## 🧑‍💻 About Me
 
-Saya adalah mahasiswa **Teknik Informatika** yang sedang mendalami pemrograman dan pengembangan perangkat lunak.
+I am an **Informatics Engineering student** currently exploring programming and software development.
 
-GitHub ini berisi berbagai **project perkuliahan, latihan pemrograman, implementasi algoritma, database, serta dokumentasi proses belajar** saya.
+This GitHub contains various **academic projects, programming exercises, algorithm implementations, database projects, and learning documentation**.
 
 ---
 
-## 🛠️ Teknologi yang Dipelajari
+## 🛠️ Technologies I'm Learning
 
-### 💻 Pemrograman
+### 💻 Programming
 
 <p align="center">
 
@@ -51,7 +51,7 @@ GitHub ini berisi berbagai **project perkuliahan, latihan pemrograman, implement
 
 ---
 
-## 📊 Statistik GitHub
+## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -63,7 +63,7 @@ GitHub ini berisi berbagai **project perkuliahan, latihan pemrograman, implement
 
 ---
 
-## 🔥 Aktivitas GitHub
+## 🔥 GitHub Activity
 
 <div align="center">
 
@@ -73,19 +73,19 @@ GitHub ini berisi berbagai **project perkuliahan, latihan pemrograman, implement
 
 ---
 
-## 🧠 Prinsip Saya
+## 🧠 My Principle
 
-> **"Ga Ada Prinsip, Lagi Hilang Arah...."**
+> **"No Principles, Just Lost My Way...."**
 
 ---
 
 <div align="center">
 
-### 🌑 Terima kasih sudah mampir!
+### 🌑 Thanks for stopping by!
 
-**Selamat ngoding dan jangan takut sama error.**
+**Keep coding and don't be afraid of errors.**
 
-⭐ Silakan lihat-lihat repository saya.
+⭐ Feel free to explore my repositories.
 
 </div>
 
