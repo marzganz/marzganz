@@ -1,110 +1,89 @@
-<div align="center">
+\<div align="center">
 
-# 👋 Hi, I'm Marzganz
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:020617&height=200&section=header&text=MARZGANZ&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Mahasiswa%20Teknik%20Informatika&descAlignY=58&descSize=18&descColor=94a3b8](https://capsule-render.vercel.app/api?type=waving\&color=0:0f172a,100:020617\&height=200\&section=header\&text=MARZGANZ\&fontSize=50\&fontColor=ffffff\&fontAlignY=38\&desc=Mahasiswa%20Teknik%20Informatika\&descAlignY=58\&descSize=18\&descColor=94a3b8)"/>
 
-### 🎓 Informatics Engineering Student
-### 💻 Java • C++ • Database • Algorithms
+# 👋 Halo, Saya Marzganz
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=MARZGANZ&fontSize=50&fontAlignY=35&desc=Informatics%20Engineering%20Student&descAlignY=55&descSize=18"/>
+### 🎓 Mahasiswa Teknik Informatika
 
-</div>
+### 💻 Java • C++ • Database • Algoritma
 
----
-
-## 🧑‍💻 About Me
-
-I'm an Informatics Engineering student currently learning programming and software development.
-
-This GitHub contains my **college projects, programming exercises, algorithm implementations, database projects, and documentation**.
-
-I'm still learning, building, breaking things, fixing them, and improving every day. 🚀
+\</div>
 
 ---
 
-## 🛠️ Tech Stack
+## 🧑‍💻 Tentang Saya
 
-<p align="center">
+Saya adalah mahasiswa **Teknik Informatika** yang sedang mendalami pemrograman dan pengembangan perangkat lunak.
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
+GitHub ini berisi berbagai **project perkuliahan, latihan pemrograman, implementasi algoritma, database, serta dokumentasi proses belajar** saya.
 
-</p>
+Masih belajar, masih sering error, masih sering bingung — tapi tetap lanjut ngoding. 😎
 
 ---
 
-## 📚 Currently Learning
+## 🛠️ Teknologi yang Dipelajari
 
-☕ Java & Object-Oriented Programming  
-⚡ C++ & Data Structures  
-🗄️ Database & SQL  
-📊 Algorithms  
-🔧 Git & GitHub  
-🌐 Web Development
+### 💻 Pemrograman
 
----
+\<p align="center">
 
-## 📂 My Projects
+\<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/SQL-334155?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-334155?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>
 
-| Repository | Description |
-|---|---|
-| 🧠 **ProjectAlgo** | C++ algorithm project |
-| 📚 **PertemuanMingguanAlgo** | Weekly algorithm exercises |
-| ☕ **All-PBO** | Java Object-Oriented Programming projects |
-| 📊 **All-Desain-Analisis-Algoritma** | Algorithm analysis and design |
-| 🗄️ **All-Basis-Data** | Database and SQL projects |
+\</p>
 
----
+### 🗄️ Database
 
-## 📊 GitHub Stats
+\<p align="center">
 
-<div align="center">
+\<img src="[https://img.shields.io/badge/PostgreSQL-1e3a5f?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-1e3a5f?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=marzganz&show_icons=true&theme=tokyonight&hide_border=true"/>
+\</p>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marzganz&layout=compact&theme=tokyonight&hide_border=true"/>
+### 🔧 Tools
 
-</div>
+\<p align="center">
+
+\<img src="[https://img.shields.io/badge/Git-7c2d12?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-7c2d12?style=for-the-badge\&logo=git\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-020617?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/VS%20Code-0f172a?style=for-the-badge&logo=visual-studio-code&logoColor=white](https://img.shields.io/badge/VS%20Code-0f172a?style=for-the-badge\&logo=visual-studio-code\&logoColor=white)"/>
+
+\</p>
 
 ---
 
-## 🔥 GitHub Streak
+## 📊 Statistik GitHub
 
-<div align="center">
+\<div align="center">
 
-<img src="https://streak-stats.demolab.com?user=marzganz&theme=tokyonight&hide_border=true"/>
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=marzganz&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=marzganz\&show_icons=true\&theme=tokyonight\&hide_border=true)"/>
 
-</div>
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=marzganz&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=marzganz\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
 
----
-
-## 🎯 My Goals
-
-- 🚀 Improve programming fundamentals
-- ☕ Master Java OOP
-- ⚡ Improve C++ & algorithm skills
-- 🗄️ Understand database design
-- 🌐 Learn web development
-- 💻 Build real-world projects
-- 📈 Keep improving my GitHub portfolio
+\</div>
 
 ---
 
-## 💡 Philosophy
+## 🔥 Aktivitas GitHub
 
-> **"Don't just learn how to code. Learn how to build."**
+\<div align="center">
 
-Every project is another step toward becoming a better developer.
+\<img src="[https://streak-stats.demolab.com?user=marzganz&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=marzganz\&theme=tokyonight\&hide_border=true)"/>
+
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-### 🚀 Thanks for visiting my profile!
+### 🌑 Terima kasih sudah mampir!
 
-⭐ Feel free to explore my repositories.
+**Selamat ngoding dan jangan takut sama error.**
 
-</div>
+⭐ Silakan lihat-lihat repository saya.
+
+\</div>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:0f172a&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,100:0f172a\&height=120\&section=footer)" width="100%"/>
