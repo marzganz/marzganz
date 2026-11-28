@@ -17,8 +17,6 @@ Saya adalah mahasiswa **Teknik Informatika** yang sedang mendalami pemrograman d
 
 GitHub ini berisi berbagai **project perkuliahan, latihan pemrograman, implementasi algoritma, database, serta dokumentasi proses belajar** saya.
 
-Masih belajar, masih sering error, masih sering bingung — tapi tetap lanjut ngoding. 😎
-
 ---
 
 ## 🛠️ Teknologi yang Dipelajari
@@ -77,9 +75,7 @@ Masih belajar, masih sering error, masih sering bingung — tapi tetap lanjut ng
 
 ## 🧠 Prinsip Saya
 
-> **"Jangan cuma belajar cara ngoding. Belajar cara membangun sesuatu."**
-
-Setiap project adalah satu langkah untuk menjadi developer yang lebih baik.
+> **"Ga Ada Prinsip, Lagi Hilang Arah...."**
 
 ---
 
