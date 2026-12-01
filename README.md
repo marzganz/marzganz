@@ -55,9 +55,9 @@ This GitHub contains various **academic projects, programming exercises, algorit
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=marzganz&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api?username=marzganz&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" height="180"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marzganz&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marzganz&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" height="180"/>
 
 </div>
 
