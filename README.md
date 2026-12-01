@@ -1,133 +1,92 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,100:120606&height=150&section=header&text=B%20O%20N%20I%20F%20A%20S%20I%20U%20S&fontSize=40&fontColor=e5e5e5&fontAlignY=42&desc=D%20A%20M%20A%20R&descAlignY=72&descSize=18&descColor=991b1b" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0b1f3a,100:102a43&height=200&section=header&text=BONIFASIUS%20DAMAR&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Informatics%20Engineering%20Student&descAlignY=58&descSize=18&descColor=93c5fd" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1300&color=991B1B&background=00000000&center=true&vCenter=true&width=560&lines=signal+lost...;no+principles.+just+lost+my+way.;still+compiling+in+the+dark.;system+status%3A+learning..." alt="typing"/>
+# 👋 Hello, I'm Bonifasius Damar
 
-</div>
-
-<br/>
-
-```text
-                  .-""""""-.
-                .'          '.
-               /   O      O   \
-              :                :
-              |      ____      |
-              :     /    \     :
-               \    \____/    /
-                '.            .'
-                  '-........-'
-
-          > you were not supposed to find this place.
-```
-
-<div align="center">
-
-`INFORMATICS ENGINEERING STUDENT`
+### 🎓 Informatics Engineering Student
+### 💻 Java • C++ • Database • Algorithms
 
 </div>
-
-<br/>
 
 ---
 
-## / about
+## 🧑‍💻 About Me
 
-Mahasiswa **Informatics Engineering** yang lagi belajar ngoding dan masih sering nyasar di tengah jalan.
+I am an **Informatics Engineering student** currently exploring programming and software development.
 
-Isi repo ini adalah tugas kuliah, latihan algoritma, project database, dan catatan belajar. Semuanya dibangun dari proses belajar, debugging, dan error yang nggak ada habisnya.
+This GitHub contains various **academic projects, programming exercises, algorithm implementations, database projects, and learning documentation**.
 
-<br/>
+---
 
-## / stack
+## 🛠️ Technologies I'm Learning
 
-<p align="left">
+### 💻 Programming
 
-<img src="https://img.shields.io/badge/-Java-000000?style=flat-square&logo=openjdk&logoColor=991b1b"/>
-<img src="https://img.shields.io/badge/-C++-000000?style=flat-square&logo=cplusplus&logoColor=991b1b"/>
-<img src="https://img.shields.io/badge/-PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=991b1b"/>
-<img src="https://img.shields.io/badge/-Git-000000?style=flat-square&logo=git&logoColor=991b1b"/>
-<img src="https://img.shields.io/badge/-GitHub-000000?style=flat-square&logo=github&logoColor=991b1b"/>
-<img src="https://img.shields.io/badge/-VS%20Code-000000?style=flat-square&logo=visual-studio-code&logoColor=991b1b"/>
+<p align="center">
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-334155?style=for-the-badge&logo=postgresql&logoColor=white"/>
 
 </p>
 
-<br/>
+### 🗄️ Database
 
-## / progress
+<p align="center">
 
-```text
-programming   ████████████████░░░░   80%
-oop           ██████████████░░░░░░   70%
-algorithms    ████████████░░░░░░░░   60%
-database      ███████████░░░░░░░░░   55%
-software dev  █████████░░░░░░░░░░░   45%
+<img src="https://img.shields.io/badge/PostgreSQL-1e3a5f?style=for-the-badge&logo=postgresql&logoColor=white"/>
 
-status        learning...
-system        still running
-exit          not found
-```
+</p>
 
-<br/>
+### 🔧 Tools
 
-## / archive
+<p align="center">
 
-```text
-academic_projects/
-java_cpp_programs/
-algorithms/
-database_projects/
-learning_notes/
-```
+<img src="https://img.shields.io/badge/Git-7c2d12?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS%20Code-0f172a?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
 
-<br/>
+</p>
 
-## / learning
+---
 
-```text
-Java & OOP
-C++ Programming
-Algorithms & Data Structures
-Database Management
-Software Development
-Git & GitHub
-```
+## 📊 GitHub Statistics
 
-<br/>
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=marzganz&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marzganz&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🔥 GitHub Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=marzganz&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🧠 My Principle
+
+> **"No Principles, Just Lost My Way...."**
 
 ---
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=marzganz&show_icons=true&hide_border=true&bg_color=00000000&title_color=991b1b&icon_color=7f1d1d&text_color=737373"/>
+### 🌑 Thanks for stopping by!
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marzganz&layout=compact&hide_border=true&bg_color=00000000&title_color=991b1b&text_color=737373"/>
+**Keep coding and don't be afraid of errors.**
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=marzganz&bg_color=000000&color=991b1b&line=7f1d1d&point=e5e5e5&area=true&area_color=1a0000&hide_border=true&height=250" width="100%"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=marzganz&hide_border=true&background=00000000&stroke=1c1917&ring=991b1b&fire=991b1b&currStreakNum=e5e5e5&sideNums=737373&currStreakLabel=991b1b&sideLabels=525252&dates=404040"/>
+⭐ Feel free to explore my repositories.
 
 </div>
 
-<br/>
-
----
-
-<div align="center">
-
-```text
-"No Principles, Just Lost My Way...."
-```
-
-<sub>every error is part of the process.</sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:120606,100:050505&height=70&section=footer" width="100%"/>
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:0b1f3a&height=120&section=footer" width="100%"/>
