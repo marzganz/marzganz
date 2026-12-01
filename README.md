@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0f172a&height=220&section=header&text=BONIFASIUS%20DAMAR&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Informatics%20Engineering%20Student&descAlignY=60&descSize=16&descColor=cbd5e1" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:111827,100:312e81&height=260&section=header&text=BONIFASIUS%20DAMAR&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=CODE%20%7C%20BUILD%20%7C%20LEARN&descAlignY=62&descSize=16&descColor=a5b4fc" width="100%"/>
 
-## 👋 Hello, I'm Bonifasius Damar
+### 👋 Hey, I'm Bonifasius Damar
 
 **🎓 Informatics Engineering Student**
 
-**💻 Java • C++ • Database • Algorithms**
+`Java` `C++` `Database` `Algorithms`
 
 </div>
 
@@ -14,65 +14,64 @@
 
 ## 🧑‍💻 About Me
 
-I am an **Informatics Engineering student** currently learning programming and software development through college projects, coding practice, and personal projects.
+I'm an **Informatics Engineering student** who is currently learning programming and software development through college projects, coding practice, and personal exploration.
 
-This GitHub contains my **academic projects, programming exercises, algorithm implementations, database projects, and learning documentation**.
+This GitHub is where I keep my **academic projects, programming exercises, algorithm implementations, database projects, and learning documentation**.
 
 ---
 
-## 🛠️ Technologies
-
-### 💻 Programming
+## ⚡ Tech Stack
 
 <p align="center">
 
-<img src="https://img.shields.io/badge/Java-111827?style=for-the-badge&logo=openjdk&logoColor=F59E0B"/>
-<img src="https://img.shields.io/badge/C%2B%2B-111827?style=for-the-badge&logo=cplusplus&logoColor=60A5FA"/>
-<img src="https://img.shields.io/badge/SQL-111827?style=for-the-badge&logo=postgresql&logoColor=38BDF8"/>
-
-</p>
-
-### 🗄️ Database
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=60A5FA"/>
-
-</p>
-
-### 🔧 Tools
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F97316"/>
-<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/VS%20Code-111827?style=for-the-badge&logo=visual-studio-code&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Java-0f172a?style=for-the-badge&logo=openjdk&logoColor=F59E0B"/>
+<img src="https://img.shields.io/badge/C%2B%2B-0f172a?style=for-the-badge&logo=cplusplus&logoColor=60A5FA"/>
+<img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=F97316"/>
+<img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/VS%20Code-0f172a?style=for-the-badge&logo=visual-studio-code&logoColor=38BDF8"/>
 
 </p>
 
 ---
 
-## 📚 Learning Journey
+## 🎮 Learning Journey
 
-- 🟦 **PBO** — Java and Object-Oriented Programming
-- 🟩 **Algorithms** — Algorithm and problem solving
-- 🟨 **Database** — SQL and database design
-- 🟪 **RPL** — Software development and system analysis
-- 🟥 **C++** — Fundamental programming and problem solving
+```text
+> Initializing developer profile...
 
-> Still learning, still building, still improving.
+[████████████████░░░░]  Programming
+[██████████████░░░░░░]  Object-Oriented Programming
+[████████████░░░░░░░░]  Algorithms
+[███████████░░░░░░░░░]  Database
+[█████████░░░░░░░░░░░]  Software Development
+
+> Status  Learning...
+> Mode    Keep Building
+```
 
 ---
 
 ## 📂 Projects
 
-This GitHub contains various projects and assignments developed during my studies.
+My repositories contain different projects and assignments from my journey as an Informatics Engineering student.
 
 - 🎓 Academic projects
-- 💻 Programming exercises
+- 💻 Java and C++ programs
 - 🧩 Algorithm implementations
 - 🗄️ Database projects
 - 📖 Learning documentation
+
+---
+
+## 📚 Currently Learning
+
+- ☕ Java and Object-Oriented Programming
+- ⚙️ C++ Programming
+- 🧠 Algorithms and Data Structures
+- 🗄️ Database Management
+- 🏗️ Software Development
+- 🔧 Git and GitHub
 
 ---
 
@@ -88,7 +87,7 @@ This GitHub contains various projects and assignments developed during my studie
 
 ---
 
-## 🔥 GitHub Activity
+## 🔥 Activity
 
 <div align="center">
 
@@ -106,12 +105,12 @@ This GitHub contains various projects and assignments developed during my studie
 
 <div align="center">
 
-### 🌙 Keep Learning. Keep Building.
+### ⚡ Keep Learning. Keep Building.
 
-**Don't be afraid of errors. They're part of the process.**
+**Every error is part of the process.**
 
-⭐ Feel free to explore my repositories.
+⭐ Explore my repositories and follow the journey.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0f172a&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:111827,100:020617&height=120&section=footer" width="100%"/>
