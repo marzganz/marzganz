@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:111827,100:312e81&height=260&section=header&text=BONIFASIUS%20DAMAR&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=CODE%20%7C%20BUILD%20%7C%20LEARN&descAlignY=62&descSize=16&descColor=a5b4fc" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,40:0f172a,70:312e81,100:7c3aed&height=260&section=header&text=BONIFASIUS%20DAMAR&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=CODE%20%7C%20BUILD%20%7C%20CREATE&descAlignY=63&descSize=16&descColor=c4b5fd&animation=fadeIn" width="100%"/>
+
+</div>
 
 ### 👋 Hey, I'm Bonifasius Damar
 
