@@ -1,28 +1,26 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:0a0a0a&height=140&section=header&text=B%20O%20N%20I%20F%20A%20S%20I%20U%20S&fontSize=38&fontColor=e5e5e5&fontAlignY=45&desc=D%20A%20M%20A%20R&descAlignY=72&descSize=18&descColor=7f1d1d" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,100:120606&height=150&section=header&text=B%20O%20N%20I%20F%20A%20S%20I%20U%20S&fontSize=40&fontColor=e5e5e5&fontAlignY=42&desc=D%20A%20M%20A%20R&descAlignY=72&descSize=18&descColor=991b1b" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3000&pause=1200&color=991B1B&background=00000000&center=true&vCenter=true&width=520&lines=signal+lost...;no+principles.+just+lost+my+way.;still+compiling+in+the+dark." alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1300&color=991B1B&background=00000000&center=true&vCenter=true&width=560&lines=signal+lost...;no+principles.+just+lost+my+way.;still+compiling+in+the+dark.;system+status%3A+learning..." alt="typing"/>
 
 </div>
 
 <br/>
 
 ```text
-              .-""""""-.
-            .'          '.
-           /   O      O   \
-          :           `    :
-          |                |
-          :    .------.    :
-           \  '        '  /
-            '.          .'
-              '-......-'
+                  .-""""""-.
+                .'          '.
+               /   O      O   \
+              :                :
+              |      ____      |
+              :     /    \     :
+               \    \____/    /
+                '.            .'
+                  '-........-'
 
-        > you were not supposed to find this place.
+          > you were not supposed to find this place.
 ```
-
-<br/>
 
 <div align="center">
 
@@ -34,44 +32,46 @@
 
 ---
 
+## / about
+
+Mahasiswa **Informatics Engineering** yang lagi belajar ngoding dan masih sering nyasar di tengah jalan.
+
+Isi repo ini adalah tugas kuliah, latihan algoritma, project database, dan catatan belajar. Semuanya dibangun dari proses belajar, debugging, dan error yang nggak ada habisnya.
+
 <br/>
 
-### / about
+## / stack
 
-Mahasiswa Informatics Engineering yang lagi belajar ngoding dan sering nyasar di tengah jalan.
-Isi repo ini: tugas kuliah, latihan algoritma, project database, dan catatan belajar. Semuanya lahir dari error yang gak kunjung selesai.
+<p align="left">
 
-<br/>
-
-### / stack
-
-<p>
 <img src="https://img.shields.io/badge/-Java-000000?style=flat-square&logo=openjdk&logoColor=991b1b"/>
 <img src="https://img.shields.io/badge/-C++-000000?style=flat-square&logo=cplusplus&logoColor=991b1b"/>
 <img src="https://img.shields.io/badge/-PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=991b1b"/>
 <img src="https://img.shields.io/badge/-Git-000000?style=flat-square&logo=git&logoColor=991b1b"/>
 <img src="https://img.shields.io/badge/-GitHub-000000?style=flat-square&logo=github&logoColor=991b1b"/>
 <img src="https://img.shields.io/badge/-VS%20Code-000000?style=flat-square&logo=visual-studio-code&logoColor=991b1b"/>
+
 </p>
 
 <br/>
 
-### / progress
+## / progress
 
 ```text
-programming   ████████████████░░░░  80%
-oop           ██████████████░░░░░░  70%
-algorithms    ████████████░░░░░░░░  60%
-database      ███████████░░░░░░░░░  55%
-software dev  █████████░░░░░░░░░░░  45%
+programming   ████████████████░░░░   80%
+oop           ██████████████░░░░░░   70%
+algorithms    ████████████░░░░░░░░   60%
+database      ███████████░░░░░░░░░   55%
+software dev  █████████░░░░░░░░░░░   45%
 
-status: descending
-exit:   not found
+status        learning...
+system        still running
+exit          not found
 ```
 
 <br/>
 
-### / archive
+## / archive
 
 ```text
 academic_projects/
@@ -83,22 +83,25 @@ learning_notes/
 
 <br/>
 
-### / learning
+## / learning
 
 ```text
-Java & OOP  ·  C++  ·  Algorithms & Data Structures
-Database Management  ·  Software Development  ·  Git & GitHub
+Java & OOP
+C++ Programming
+Algorithms & Data Structures
+Database Management
+Software Development
+Git & GitHub
 ```
 
 <br/>
 
 ---
 
-<br/>
-
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=marzganz&show_icons=true&hide_border=true&bg_color=00000000&title_color=991b1b&icon_color=7f1d1d&text_color=737373&ring_color=991b1b"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=marzganz&show_icons=true&hide_border=true&bg_color=00000000&title_color=991b1b&icon_color=7f1d1d&text_color=737373"/>
+
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marzganz&layout=compact&hide_border=true&bg_color=00000000&title_color=991b1b&text_color=737373"/>
 
 <br/><br/>
@@ -115,8 +118,6 @@ Database Management  ·  Software Development  ·  Git & GitHub
 
 ---
 
-<br/>
-
 <div align="center">
 
 ```text
@@ -125,6 +126,8 @@ Database Management  ·  Software Development  ·  Git & GitHub
 
 <sub>every error is part of the process.</sub>
 
-</div>
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:000000&height=60&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:120606,100:050505&height=70&section=footer" width="100%"/>
+
+</div>
