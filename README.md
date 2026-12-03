@@ -64,15 +64,7 @@ This GitHub contains various **academic projects, programming exercises, algorit
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=marzganz&show_icons=true&hide_border=true&bg_color=020617&title_color=ffffff&text_color=94a3b8&icon_color=94a3b8&count_private=true" width="70%" alt="GitHub Statistics"/>
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=marzganz&theme=dark&hide_border=true&background=020617&ring=334155&fire=94a3b8&currStreakLabel=ffffff&sideLabels=94a3b8&dates=64748b" width="70%" alt="GitHub Streak"/>
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/marzganz/marzganz/output/github-contribution-grid-snake-dark.svg" width="95%" alt="GitHub Contribution Snake"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=marzganz&theme=github_dark" width="95%" alt="GitHub Activity"/>
 
 </div>
 
