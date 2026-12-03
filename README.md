@@ -50,38 +50,17 @@ This GitHub contains various **academic projects, programming exercises, algorit
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=94A3B8&center=true&vCenter=true&width=500&lines=Learning+Java+and+C%2B%2B...;Exploring+Databases...;Solving+Algorithms...;Debugging+at+midnight..." alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=94A3B8&center=true&vCenter=true&width=700&lines=Learning+Java+%26+C%2B%2B;Building+Academic+Projects;Exploring+Databases;Improving+Programming+Skills" alt="Current journey"/>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0f172a&height=2&section=header&width=600"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,100:020617&height=100&section=header&text=LEARN%20%E2%80%A2%20BUILD%20%E2%80%A2%20DEBUG%20%E2%80%A2%20IMPROVE&fontSize=20&fontColor=94a3b8&fontAlignY=50" width="80%"/>
 
-<br/>
+<br/><br/>
 
-**Code • Learn • Debug • Repeat**
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=020617&height=2&section=header&width=600"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=marzganz&bg_color=020617&color=94a3b8&line=334155&point=ffffff&area=true&hide_border=true" width="95%" alt="GitHub activity"/>
 
 </div>
-
-```java
-public class Damar {
-    String role       = "Informatics Engineering Student";
-    String[] learning = {"Java", "C++", "SQL", "PostgreSQL"};
-    String status     = "Lost, but still compiling...";
-
-    void dailyRoutine() {
-        while (true) {
-            code();
-            error();
-            debug();
-            learn();
-        }
-    }
-}
-```
 
 ---
 
