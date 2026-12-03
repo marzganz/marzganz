@@ -51,15 +51,35 @@ This GitHub contains various **academic projects, programming exercises, algorit
 
 ---
 
-## 📊 GitHub Statistics
+## 🚀 Current Journey
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=marzganz&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" height="180"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=94A3B8&center=true&vCenter=true&width=500&lines=Learning+Java+and+C%2B%2B...;Exploring+Databases...;Solving+Algorithms...;Debugging+at+midnight..." alt="Typing animation"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marzganz&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" height="180"/>
+<br/><br/>
+
+<img src="https://img.shields.io/github/followers/marzganz?style=for-the-badge&logo=github&label=Followers&color=1e3a5f&labelColor=020617" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/marzganz?style=for-the-badge&logo=github&label=Total%20Stars&color=334155&labelColor=020617" alt="Total stars"/>
 
 </div>
+
+```java
+public class Damar {
+    String role       = "Informatics Engineering Student";
+    String[] learning = {"Java", "C++", "SQL", "PostgreSQL"};
+    String status     = "Lost, but still compiling...";
+
+    void dailyRoutine() {
+        while (true) {
+            code();
+            error();
+            debug();
+            learn();
+        }
+    }
+}
+```
 
 ---
 
@@ -67,7 +87,7 @@ This GitHub contains various **academic projects, programming exercises, algorit
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=marzganz&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=marzganz&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
 </div>
 
