@@ -5,6 +5,7 @@
 # 👋 Hello, I'm Bonifasius Damar
 
 ### 🎓 Informatics Engineering Student
+
 ### 💻 Java • C++ • Database • Algorithms
 
 </div>
@@ -24,29 +25,23 @@ This GitHub contains various **academic projects, programming exercises, algorit
 ### 💻 Programming
 
 <p align="center">
-
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL-334155?style=for-the-badge&logo=postgresql&logoColor=white"/>
-
 </p>
 
 ### 🗄️ Database
 
 <p align="center">
-
 <img src="https://img.shields.io/badge/PostgreSQL-1e3a5f?style=for-the-badge&logo=postgresql&logoColor=white"/>
-
 </p>
 
 ### 🔧 Tools
 
 <p align="center">
-
 <img src="https://img.shields.io/badge/Git-7c2d12?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/VS%20Code-0f172a?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-
 </p>
 
 ---
@@ -59,8 +54,15 @@ This GitHub contains various **academic projects, programming exercises, algorit
 
 <br/><br/>
 
-<img src="https://img.shields.io/github/followers/marzganz?style=for-the-badge&logo=github&label=Followers&color=1e3a5f&labelColor=020617" alt="Followers"/>
-<img src="https://img.shields.io/github/stars/marzganz?style=for-the-badge&logo=github&label=Total%20Stars&color=334155&labelColor=020617" alt="Total stars"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0f172a&height=2&section=header&width=600"/>
+
+<br/>
+
+**Code • Learn • Debug • Repeat**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=020617&height=2&section=header&width=600"/>
 
 </div>
 
@@ -83,16 +85,6 @@ public class Damar {
 
 ---
 
-## 🔥 GitHub Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=marzganz&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-</div>
-
----
-
 ## 🧠 My Principle
 
 > **"No Principles, Just Lost My Way...."**
@@ -105,8 +97,12 @@ public class Damar {
 
 **Keep coding and don't be afraid of errors.**
 
+<br>
+
 ⭐ Feel free to explore my repositories.
 
-</div>
+<br>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:0f172a&height=120&section=footer" width="100%"/>
+
+</div>
